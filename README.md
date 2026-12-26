@@ -42,67 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Business Snapshot & Analytics](https://xero.com)**  
-
-  Built-in financial health dashboard inside Xero displaying visual profitability trends, cash-in vs. cash-out flows, average debtor/creditor days, and gross profit margins at a glance.
-
-
-
-- **[Fathom](https://fathomhq.com)**  
-
-  Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets.
-
-
-
-- **[Spotlight Reporting](https://spotlightreporting.com)**  
-
-  Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom KPI scorecards.
-
-
-
-- **[Syft Analytics (by Xero)](https://syftanalytics.com)**  
-
-  Interactive financial health, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual scorecards and cash-flow monitors.
-
-
-
-- **[Reach Reporting](https://reachreporting.com)**  
-
-  Visual financial reporting and automated live-data dashboard software enabling accountants and CFOs to build custom multi-entity financial statements and client health boards.
-
-
-
-- **[Datarails](https://datarails.com)**  
-
-  Excel-native FP&A and financial analytics solution automating ERP/CRM data consolidation, variance analysis, and live executive web dashboards while keeping native Excel models.
-
-
-
-- **[Jirav](https://jirav.com)**  
-
-  All-in-one FP&A and financial dashboard software uniting driver-based financial modeling, workforce planning, three-statement forecasting, and executive KPI scorecards.
-
-
-
-- **[Klipfolio (Klips & PowerMetrics)](https://klipfolio.com)**  
-
-  Cloud business dashboard and KPI metric tracking platform connecting accounting, payment, CRM, and spreadsheet sources into live executive scorecards and TV wallboards.
-
-
-
-- **[Geckoboard](https://geckoboard.com)**  
-
-  Real-time KPI dashboard and TV wallboard platform designed for broadcasting live revenue, cash-flow, Stripe payment, and operational health metrics across office screens and Slack.
-
-
-
-- **[Intuit QuickBooks Cash Flow & Performance Dashboard](https://intuit.com)**  
-
-  Cloud accounting cockpit built into QuickBooks Online and Enterprise providing real-time cash-flow projections, expense breakdowns, overdue invoice alerts, and industry benchmarks.
-
-
+| Product | Description | Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Intuit QuickBooks Cash Flow & Performance Dashboard](https://intuit.com)** | Cloud accounting cockpit built into QuickBooks Online and Enterprise providing real-time cash-flow projections, expense breakdowns, overdue invoice alerts, and industry benchmarks. | Starts at **\/month** (Simple Start, 1 user); Essentials at \/month (3 users); Plus at \/month (5 users). | **Free Tier (\/mo):** Solopreneur plan limited to 1 user, 1 bank account, and ~2 custom invoices/month. **Free Trial:** 30 days (credit card required). | ~\.45B FY26 annual revenue (~\–\ market cap) |
+| **[Xero Business Snapshot & Analytics](https://xero.com)** | Built-in financial health dashboard inside Xero displaying visual profitability trends, cash-in vs. cash-out flows, average debtor/creditor days, and gross profit margins at a glance. | Starts at **\/month** (Early/Ignite, 20 invoices & 5–10 bills/mo); Growing at \/month; Established at \/month. | **Free Trial only:** 30 days with full core feature access (no credit card required). | ~NZ\.75B FY26 annual revenue (~NZ\.5B–\.5B market cap) |
+| **[Datarails](https://datarails.com)** | Excel-native FP&A and financial analytics solution automating ERP/CRM data consolidation, variance analysis, and live executive web dashboards while keeping native Excel models. | Starts at **~\,000–\,000/year** (custom quote; Professional tier: 2 user seats, 1 data integration). | **Demo only (no free tier or trial):** Evaluation requires a scheduled sales demo; no self-serve sandbox. | \ valuation (Series C, Jan 2026); ~\ est. ARR |
+| **[Jirav](https://jirav.com)** | All-in-one FP&A and financial dashboard software uniting driver-based financial modeling, workforce planning, three-statement forecasting, and executive KPI scorecards. | Starts at **~\,000/year** (direct SMB) or **\/month** (Controller Essentials wholesale for accounting firms). | **Demo only (no free tier or trial):** Evaluation requires a guided product demo with sales. | ~\ valuation (Series B, Jul 2023); ~\–\ est. ARR |
+| **[Syft Analytics (by Xero)](https://syftanalytics.com)** | Interactive financial health, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual scorecards and cash-flow monitors. | Starts at **\/month** (Standard, single entity); Plus at \/month; Advanced at \/month. | **Free Trial:** 14 days with full access (no credit card required); limited free evaluation tier available. | \ acquisition valuation (by Xero, Sep 2024); ~\.4M revenue |
+| **[Klipfolio (Klips & PowerMetrics)](https://klipfolio.com)** | Cloud business dashboard and KPI metric tracking platform connecting accounting, payment, CRM, and spreadsheet sources into live executive scorecards and TV wallboards. | Starts at **\/month** billed annually (Klips Base: 3 dashboards, unlimited users, 4-hr refresh); Grow at \/month. | **Free Trial only:** 14 days for Klips (no credit card required); 30 days for PowerMetrics. | ~\–\.5M est. ARR |
+| **[Spotlight Reporting](https://spotlightreporting.com)** | Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom KPI scorecards. | Starts at **\/month** (Business plan, 1 organization); Business 10 & Advisor Starter at \/month (up to 10 orgs). | **Free Trial only:** 14 days with full feature access (no credit card required). | ~\.7M est. ARR |
+| **[Geckoboard](https://geckoboard.com)** | Real-time KPI dashboard and TV wallboard platform designed for broadcasting live revenue, cash-flow, Stripe payment, and operational health metrics across office screens and Slack. | Starts at **\/month** billed annually (\/mo monthly; Essential: 1–2 dashboards, 1 editor, 90+ integrations). | **Free Trial only:** 14 days on all paid plans (no credit card required). | ~\.5M–\.2M est. ARR |
+| **[Reach Reporting](https://reachreporting.com)** | Visual financial reporting and automated live-data dashboard software enabling accountants and CFOs to build custom multi-entity financial statements and client health boards. | Starts at **\/month** (1 data connection, unlimited users/portals); 10 connections at \/month. | **Free Tier (\/mo):** Post-trial view-only dashboard access for up to 5 workspace members. **Free Trial:** 30 days (no credit card required). | ~\.1M–\.4M est. ARR (~\ est. valuation) |
+| **[Fathom](https://fathomhq.com)** | Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets. | Starts at **\/month** (Pro Starter, 1 company) or **\/month** (Portfolio, up to 100 companies). | **Free Trial only:** 14 days with all features unlocked. | Acquired by The Access Group (Aug 2022; standalone revenue undisclosed) |
 
 ## Open-Source GitHub Projects
 
